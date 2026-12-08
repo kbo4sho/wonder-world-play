@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#e9d6b6">
+<meta name="format-detection" content="telephone=no">
+<title>Wonder World · the garden</title>
+  <script type="module" crossorigin src="./assets/index-prEt6qFa.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BAxHtMtS.css">
+</head>
+<body>
+<canvas id="c" tabindex="0" aria-label="Wonder World garden. Walk with WASD or arrows, jump with Space, and use nearby objects with E."></canvas>
+<div id="hud">
+  <div id="badge" class="paper" title="This pond and boat were added to the world by the Paper Boat pack">
+    <svg viewBox="0 0 48 36" aria-hidden="true"><path d="M4 20 L44 20 L37 31 L11 31 Z" fill="#f6efe2" stroke="#5b5048" stroke-width="1.6" stroke-linejoin="round"/><path d="M14 20 L24 4 L34 20" fill="#fbf7ef" stroke="#5b5048" stroke-width="1.6" stroke-linejoin="round"/><path d="M2 33 q6 -3 11 0 t11 0 t11 0 t11 0" fill="none" stroke="#7f97a3" stroke-width="1.6"/></svg>
+    <div><div class="kicker">Pack in this world</div><div class="badge-title">Paper Boat <span>· 10/1</span></div><div class="badge-sub">added the pond &amp; the paper boat</div></div>
+  </div>
+  <div id="title"><span>Wonder World</span><small>the garden at golden hour</small></div>
+  <button id="sound-toggle" class="paper" type="button" aria-pressed="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 9h4l5-4v14l-5-4H4z"/>
+      <g class="sound-waves"><path d="M16 8a6 6 0 0 1 0 8M19 5a10 10 0 0 1 0 14"/></g>
+      <path class="sound-slash" d="m3 3 18 18"/>
+    </svg>
+    <span>Sound off</span>
+  </button>
+  <div id="toasts" role="status" aria-live="polite" aria-atomic="false"></div>
+  <div id="bubbles"></div>
+  <div id="card" class="paper hidden" role="dialog" aria-labelledby="card-q" aria-describedby="card-who">
+    <div class="wash"></div>
+    <div id="card-kicker" class="kicker">Your turn · at the lookout</div>
+    <div id="card-q" class="card-q"></div>
+    <div id="card-who" class="card-who"></div>
+    <div class="card-hint">Grown-up: read it out loud together. There’s no wrong answer.</div>
+    <div class="card-btns"><a id="card-story" hidden>Read the story</a><button id="card-next">Another wonder</button><button id="card-done" class="primary">We talked about it</button></div>
+  </div>
+  <div id="archive" class="paper hidden" role="dialog" aria-labelledby="archive-title">
+    <div class="wash"></div>
+    <header class="arch-head">
+      <div><div class="kicker">Story shelf · Wonder Daily</div><h2 id="archive-title">Past mornings</h2>
+      <p class="arch-lead">Pick a story to read together. It opens in the Wonder Daily reader. Tap back to come home.</p></div>
+      <button id="archive-close" class="arch-close">Back to the house</button>
+    </header>
+    <ol id="archive-list" class="arch-list" tabindex="-1"></ol>
+    <div class="arch-foot"><kbd>↑</kbd><kbd>↓</kbd> choose · <kbd>Enter</kbd> read · <kbd>Esc</kbd> close</div>
+  </div>
+  <section id="lesson-tools" class="paper hidden" aria-labelledby="lesson-title">
+    <div class="kicker">A place from Wonder Daily</div><h2 id="lesson-title"></h2>
+    <p id="lesson-question"></p>
+    <div class="lesson-btns"><button id="lesson-wonder">Wonder together</button><a id="lesson-read">Read the story</a><button id="lesson-sound" aria-pressed="false">Sound off</button></div>
+  </section>
+  <div id="prompt" class="paper hidden"></div>
+  <div id="hint" class="paper"><kbd>W A S D</kbd> or arrows to walk · <kbd>Space</kbd> jump &amp; climb · <kbd>E</kbd> use nearby objects · drag to look</div>
+  <div id="touch">
+    <div id="stick" aria-label="Move: put your thumb anywhere here"><div id="stick-base"><div id="nub"></div></div></div>
+    <button id="btn-action" class="tbtn hidden" >Pick up</button>
+    <button id="btn-jump" class="tbtn big" data-mode="jump" aria-label="Jump or climb">Jump<small>&amp; climb</small></button>
+    <div id="look-hint">drag here to look</div>
+  </div>
+  <div id="loading" class="paper"><span class="brush"></span>Painting the garden…</div>
+</div>
+</body>
+</html>
